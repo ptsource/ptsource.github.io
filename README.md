@@ -53,7 +53,9 @@ PTSource is a software solutions provider. We provide efficient, reliable and ch
 * [MiniVMDOS Gallery](https://minivmdos.ptsource.eu/)
 * [Weblock Demo](https://weblock.demo.ptsource.eu/)
 
-
+<p align="center" width="100%">
+    <a href="https://store.ptsource.eu/soft/platform/start" target="_blank"><img src="/images/bannerplatform.png" alt="PTSource Developer Platform"></a> 
+</p>
 <p align="center" width="100%">
 <a href="https://european-union.europa.eu/"><img src="/images/madeeu.png"></a><a  href="https://noaimovement.com/"><img src="/images/noai.png"></a>
 </p>
